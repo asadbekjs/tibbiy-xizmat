@@ -1,0 +1,35 @@
+/* Core styles */
+a {
+  text-decoration: none;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header section styles */
+.header__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__navigation {
+  display: flex;
+  gap: 24px;
+}
+.header__link {
+  color: #00856f;
+}
+.header__link.active {
+  color: #00453a;
+}
+.header__btn {
+  padding: 10px 24px;
+  border-radius: 40px;
+  border: 1px solid #00856f;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 700;
+  color: #00856f;
+  background-color: transparent;
+}
