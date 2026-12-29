@@ -1,4 +1,13 @@
+/* Google fonts */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
 /* Core styles */
+* {
+  margin: 0;
+}
+body {
+  font-family: "DM Sans", sans-serif;
+}
 a {
   text-decoration: none;
 }
@@ -8,6 +17,9 @@ a {
 }
 
 /* Header section styles */
+.header {
+  background-color: #dce9e2;
+}
 .header__wrapper {
   display: flex;
   justify-content: space-between;
@@ -35,6 +47,9 @@ a {
 }
 
 /* Hero section styles */
+.hero {
+  background-color: #dce9e2;
+}
 .hero__wrapper {
   display: flex;
   align-items: center;
@@ -47,4 +62,29 @@ a {
   font-weight: 700;
   letter-spacing: 8%; /* 14px * 0.08 = 1.12 */
   line-height: 150%; /* 14px * 1.5 = 21 */
+}
+.hero__title {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 130%;
+  color: #212519;
+}
+.hero__description {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #495057;
+}
+.hero__btn {
+  padding: 16px 32px;
+  border-radius: 40px;
+  background-color: #00856f;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.hero__btn > i {
+  margin-right: 8px;
 }
